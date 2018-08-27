@@ -1,5 +1,6 @@
 ## Introduction
-A key goal of this jamboree is that participants create, or begin to create, pipelines or pipeline modules suitable for incorporation into the HCA Data Coordination Platform. To facilitate the focused development of a collection of pipelines we are offering a challenge (prize TBD). Participation in the specific challenge is optional, and attendees interested in building other pipelines or pipeline modules will be supported.
+During this jamboree participants will create, or begin to create, pipelines or pipeline modules suitable for incorporation into the HCA Data Coordination Platform. The goal is to produce draft pipelines that can run in Firecloud. We want to instantiate the participating community with the knowledge that will enable them to continue development of a collection of pipelines when they have returned home. To this end we are offering a challenge (prize TBD) to work with others to create a pre-selected pipeline. Participation in the specific challenge is optional, and attendees interested in building other pipelines or pipeline modules will be supported. 
+          
 
 On the first half of day 1, we will present the theory behind developing containerized and scalable pipelines; in addition, participants will learn about the pipelines we have developed for the HCA (Smart-seq2, Optimus). The rest of the workshop will be devoted to creating pipelines or modules in groups, as attendees choose.
 
@@ -53,6 +54,12 @@ On the first half of day 1, we will present the theory behind developing contain
 3:30 Break
 
 4:00 Break up into groups and discuss pipeline prposals
+
+5:30 Wrap-up and questions
+
+
+
+Day 2 Building Pipelines (all day)
 
 
 
