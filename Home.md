@@ -13,7 +13,7 @@ For most of day 1, we will present the theory behind developing containerized an
 
 9:00 [Welcome and Introductions, Overview of the 2 days](https://docs.google.com/presentation/d/1ozHuHP6TQUgsyH88scR3vRyjZxt6_T9bNAaxBqS3LXk/edit#slide=id.p)
 
-9:15 Introduction to HCA DCP pipelines - this includes the following topics:
+9:15 [Introduction to HCA DCP pipelines](https://docs.google.com/presentation/d/1-YcjBw0XBOBb8Y8UgsTCsorJmdCXjGz5DZeCIoCG18c/edit#slide=id.p) - this includes the following topics:
 
 * What is a pipeline? 
 * What are the HCA pipelines?
