@@ -51,7 +51,6 @@ For most of day 1, we will present the theory behind developing containerized an
 3:00 Preparing to build a pipeline
 * Best practices for development
 * SOP for local development
-* Tools available for use in building a pipeline
 
 3:30 Break
 
