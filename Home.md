@@ -23,7 +23,7 @@ For most of day 1, we will present the theory behind developing containerized an
 
 10:15 Break
 
-10:45 Introduction to the HCA DCP - including the following topics:
+10:45 [Introduction to the HCA DCP](https://docs.google.com/presentation/d/1jYk7BwS7boQMq_eN9_H_VMtksdKMnV87zPiQAqjlm1E/edit#slide=id.p) - including the following topics:
 * Data life cycle in the HCA
 * Leveraging components of the HCA DCP in pipelines
 * Ingest
@@ -36,20 +36,20 @@ For most of day 1, we will present the theory behind developing containerized an
 
 12:00 Lunch
 
-1:00 Introduction to HCA workflow languages, including: 
+1:00 [Introduction to HCA workflow languages](https://docs.google.com/presentation/d/1ULmIiKmbWRpcQV-CHIrwPNB_4mR_f5msBai3hZqRXcE/edit#slide=id.p), including: 
 * Workflow Definition Language (OpenWDL)
 * Common Workflow Language (CWL)
 * Pipelining with WDL and Cromwell
 * Hello World Practical
 
-2:00 Introduction to containerization and using containers, including:
+2:00 [Introduction to containerization and using containers](https://docs.google.com/presentation/d/19vIuAe1dUhg_8lTh5NZdOw5OssmFgjFOmkBfwb5G_64/edit#slide=id.p), including:
 * Theory and basic commands
 * Working with Docker interactively
 * Dockerfile best practices
 * Hello World Docker
 
 3:00 Preparing to build a pipeline
-* Best practices for development
+* [Best practices for development](https://docs.google.com/presentation/d/1A1dUxCzK6Jpz7IJbw75S0bDUvGTKcWjsUt30_lH1M-0/edit#slide=id.p)
 * SOP for local development
 
 3:30 Break
